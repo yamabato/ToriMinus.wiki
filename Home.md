@@ -6,3 +6,13 @@
 　また、上の画像は当時作成されたアイコンです。
 
 ## [概要](https://github.com/yamabato/ToriMinus/wiki/概要)
+
+## [字句解析](https://github.com/yamabato/ToriMinus/wiki/字句解析)
+
+## [データ型](https://github.com/yamabato/ToriMinus/wiki/データ型)
+
+## [式](https://github.com/yamabato/ToriMinus/wiki/式)
+
+## [文](https://github.com/yamabato/ToriMinus/wiki/文)
+
+## [Pyfunc](https://github.com/yamabato/ToriMinus/wiki/Pyfunc)
